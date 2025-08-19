@@ -96,7 +96,6 @@ El proyecto se divide en dos grandes partes:
 ## Patrones de diseño utilizados
 
 - **DAO (Data Access Object)**: Para separar la lógica de acceso a datos de la lógica de negocio
-- **Factory Method**: Para crear entidades de forma flexible según el contexto
 - **Observer**: Para manejar notificaciones y actualizaciones en tiempo real
 - **Strategy**: Para permitir diferentes métodos de autenticación (Firebase, credenciales locales, etc.)
 
